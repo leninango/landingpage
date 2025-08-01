@@ -1,0 +1,16 @@
+body{
+    background-color: violet;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1{
+ text-align: center;
+ line-height: 1.5;
+}
+
+
+
+ul{
+    color: aqua;
+    font-size: 30px;
+}
